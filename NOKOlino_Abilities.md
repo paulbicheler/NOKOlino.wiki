@@ -7,15 +7,11 @@ NOKO stands for NOras and NiKOs Monster. Thus NOKOlino is a small NOKO.
 ### What can NOKOlino do?
 Well NOKOlino is a master at sitting around and offering funny comments.
 
-### Ah ja. Und was kann er ...rein technisch?
-  
-Wird seine Taste gedrückt, fängt er an zu lachen. Wenn er einfach nur eingeschaltet ist, so sagt er statistisch alle 10 Minuten etwas zufällig ausgewähltes. Das ist doch eine ganze Menge für ein Stoffmonster!  
-
 ### Ha ok. And what's he able to really do?
 
 If you push his belly button then he starts laughing. If you let him sit around then he will play a randomly selected sound every 10 minutes on average. That's already alot for such a small plush monster.
   
-** Belly button*
+**Belly button*
 ![NOKOlino Belly](http://www.nikolairadke.de/NOKOlino/nokolino_bauch.png) 
 He offers a comments if you push the button under his belly because he is very ticklish. This button actually consists of of four different physical buttons joined throught a board resulting in a pretty big surface. You can't miss it.
 
