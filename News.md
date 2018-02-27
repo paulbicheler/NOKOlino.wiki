@@ -1,0 +1,14 @@
+Im Laufe der Zeit gibt es immer kleine Änderungen - naja, Fehlerkorrekturen, oder Verbesserungen, die ich natürlich im Wiki einpflege. Damit der geneigte NOKOlino-Fan weiß, ob sich ein neuer Blick lohnt, notiere ich nun die Änderungen hier auf dieser Seite.
+
+Die Änderungen an der Software werden ja bereits dokumentiert: https://github.com/NikolaiRadke/NOKOlino/blob/master/NEWS.md
+
+## 2018
+* **22.02.2018** NOKOlinos Vorstellung im Make Magazin wird hier gezeigt.  
+* **27.01.2018** Und nochmal für Firmware 1.0-270118. Der ATtiny muss nicht mehr ausgewählt werden.  
+* **26.01.2018** Das Wiki wurde für die neue Firmware 1.0-260118 angepasst. NOKOlino lässt sich nun einfacher konfigurieren.  
+* **13.01.2018** Unterstützung für das 32MBit JQ6500-Modul und ein erweitertes Sprachset hinzugefügt.  
+* **11.01.2018** **Fehlerkorrekturen:**    
+  * Es werden 2 **M2**-Schrauben statt 2 **M3**-Schrauben verwendet.  
+  * [Teil 1: Hauptplatine](1_NOKOlino_Platine): Der **Lautsprecherausgang** des **MP3-Moduls** war falsch markiert,sie liegen an **Pin 16 (+), Pin 15 (-)**, nicht an **Pin 16 (+), Pin 14 (-)**.  
+  * [Der ATTiny](Attiny):  Hinweise, wie die **Busy**-Auswertung bei einem Breadboard einzustellen ist, wurde hinzugefügt. In diesem Fall sollte in Zeile **49** der Wert von 1 auf 50 oder höher gesetzt werden. Beim Einsetzen in die gelötete Platine muss der Wert wieder auf 1 zurück gesetzt werden.  
+* **03.01.2018** NOKOlino ist fertig, das Wiki ist am Start!  

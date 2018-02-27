@@ -1,0 +1,26 @@
+# Danke
+
+an alle Leute, die bei der Entwicklung mitgeholfen haben:  
+
+* **Mein Vater** für Verstärkerdesign, Konstruktionsdesign, viel Lötarbeit  und technischer Unterstützung.  
+* **Meine Mutter** für Hinweise zur Monsterhülle.  
+* **Nora Lindner** für Näharbeit und Hüllenkonstruktion sowie Sprach- und Rechtschreibkorrekuren.  
+* **Carsten Caniglia** für NOKOlinos (und NOKOs) Stimme. Hier ist seine [Homepage](https://filmmakers.de/carsten-caniglia).  
+* **Thomas Stolt** für die Entwicklung der kommenden Platine.  
+* **Helga Hanssen** vom Make Magazin für die Vorstellung im Heise-Ticker und im Magazin.  
+  
+Und an die Communitiy für Verbesserungen und Fehlerkorrekturen:  
+  
+* **"Brickhub"** für Fehlerkorrekturen.  
+
+Verwendete Ressourcen:  
+
+- **Arduino Board und IDE** - [www.arduino.cc](http://www.arduino.cc)  
+- **ATtiny Core** - [David A. Mellis](https://github.com/damellis)  
+- **JQ6500 Uploader** - [Reinhard Max](https://chiselapp.com/user/rmax/repository/jq6500/home)  
+- **Hülleninspiration - Ninni** - [RevoluzZa Blog](http://blog.revoluzzza.com/2009/02/25/tutorial-hopw-to-sew-a-revoluzzzionary-monster-wie-man-ein-revoluzzzionares-monster-naht/)  
+- **VCC messen** - [Tim on mikrocontroller.net](https://www.mikrocontroller.net/topic/315667)  
+
+Zum Schluss auch an den Heise-Verlag für Vorstellung des Rackers im Heise-Ticker und in Make-Magazin, in dem NOKO schon viel Verbreitung erfahren hatte und NOKOlino daher nicht fehlen darf: [NOKOlino im Make-Magazin](Nokolino-Make)  
+
+**Vielen Dank!**  
