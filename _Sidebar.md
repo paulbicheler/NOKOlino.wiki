@@ -20,5 +20,5 @@
 [Feedback](Feedback)  [Feedback](Feedback)  
 [Danke](Danke)  [Thanks](Thanks)
 [NOKOlino in Make Magazin](NOKOlino-Make)
- 
+[Translation overview](Translated Pages)
   
