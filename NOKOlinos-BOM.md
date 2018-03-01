@@ -1,38 +1,38 @@
-# Liste der elektronischen Bauteile
+# List of electronic components
 
-### Module
+### Modules
 
-- ATiny85 oder ATtiny45  
-- MP3-Modul JQ6500-16p  
-- Lautsprecher 8Ohm, rechteckig, ca. 20x40mm  
-- Akku 1000mAh, 48x30x9mm
-- Lademodul TP4056-Protect  
-- Micro-USB-Buchsenplatine  
+- ATiny85 or ATtiny45  
+- MP3-Module JQ6500-16p  
+- Speaker 8Ohm, rectangular, ca. 20x40mm  
+- Rechargable battery 1000mAh, 48x30x9mm
+- Charging module TP4056-Protect  
+- Micro-USB-socket breakout board
   
 ### NOKOlino  
   
-**1** Lochstreifenplatine 160x100mm, 2,54mm Rastermaß für eine 6,2x5,9cm-Platine
-**1** Platine 160x100mm, unbedruckt für zwei 6,2x5,9-Platinen  
-**1** IC-Sockel, 8-pohlig für den ATtiny  
-**1** Schiebeschalter (2- oder 3-polig) mit Befestigungslöchern  
-**4** Taster mit langen Tasten   
-**4** Tastkappen  
+**1** Protoboard / Strip board 160x100mm, 2,54mm pin spacing for 6,2x5,9cm-board
+**1** Board 160x100mm, unprinted für zwei 6,2x5,9-Platinen  
+**1** IC-socket, 8-pin for the ATtiny  
+**1** Slideswitch (with 2 or 3-pin) with mounting holes
+**4** Tactile switch with tall button 
+**4** button caps
   
-Alle diese Teile auf einem Haufen sollte dann so aussehen:  
-(**ACHTUNG:** Das Lademodul stimmt nicht!)  
+Together these components would look something like this.
+(**ATTENTION:** The picture shows the wrong charging module!)  
   
-![NOKOlino_Teile](http://www.nikolairadke.de/NOKOlino/teile.png)  
+![NOKOlino_Parts](http://www.nikolairadke.de/NOKOlino/teile.png)  
   
-### Zum Flashen das ATtiny  
+### Tp flash the ATtiny  
   
 - Arduino (Uno, Nano,...)  
-- 1 Elko 10µF  
-- Steckbrett und Steckdrähte zum Verbinden  
+- 1 10µF capacitor
+- Breadboard and Jumperwires
 
-### Und natürlich...  
+### And of course...  
   
-- Schaltlitze in diversen Farben, 0,22mm², ggf. starres Kabel für feste Brücken  
-- Netzteil, 5V 1A mit Micro-USB-Kabel.
+- Stranded copper wires in a number of colours, 0,22mm², and solid core wire if necessary to create bridges
+- Powersupply, 5V 1A with Micro-USB A cable.
   
 
-[Hier geht es weiter](NOKOlinos-Material).
+[Moving on](NOKOlinos-Craftsupplies).
